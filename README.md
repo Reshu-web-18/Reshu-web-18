@@ -33,7 +33,6 @@
 
 - **Shine Coaching** — Coaching website
 - **Web Portfolio** — Personal portfolio
-- **Cyber Shield** — Cyber safety project
 
 ### Connect with Me
 
