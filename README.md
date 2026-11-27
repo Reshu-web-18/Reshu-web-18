@@ -41,3 +41,12 @@
     GitHub Profile
   </a>
 </p>
+
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/reshu-web-18/Reshu-web-18/output/github-contribution-grid-snake-dark.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
+</p>
